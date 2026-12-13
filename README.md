@@ -2,7 +2,7 @@
 
 Personal portfolio of **Absar Khattak**, Local SEO & GMB Expert (AEO / GEO), Islamabad.
 
-Live: https://absar-eng.github.io/portfolio/
+Live: https://absar-eng.github.io/AK/
 
 ## Stack
 Plain HTML, CSS and JavaScript. No build step and no dependencies; it is hosted on GitHub Pages.
