@@ -269,7 +269,7 @@ p { margin: 0 0 1rem; }
 .browser__bar i { width: 10px; height: 10px; border-radius: 50%; background: #FF5F57; }
 .browser__bar i:nth-child(2) { background: #FEBC2E; } .browser__bar i:nth-child(3) { background: #28C840; }
 .browser__bar span { margin-left: .6rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.browser img { width: 100%; clip-path: inset(0 100% 0 0); }
+.browser img { width: 100%; height: auto; color: transparent; background: #fff; clip-path: inset(0 100% 0 0); }
 .slide.is-active .browser img { animation: wipe 1.2s var(--ease) .35s forwards; }
 @keyframes wipe { to { clip-path: inset(0 0 0 0); } }
 .slide figcaption h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-bottom: 1rem; }

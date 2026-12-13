@@ -133,6 +133,11 @@
   if (show) {
     const slides = $$('.slide', show), tabs = $$('.tab', show), dots = $$('.showcase__dots span', show);
     const DUR = 6000; let cur = 0, timer, visible = false;
+    // Make sure every slide image is downloaded and decoded up front
+    $$('img', show).forEach(img => {
+      img.loading = 'eager';
+      img.decode?.().catch(() => {});
+    });
     show.style.setProperty('--dur', DUR + 'ms');
     const go = i => {
       cur = (i + slides.length) % slides.length;
