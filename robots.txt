@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://absar-eng.github.io/portfolio/sitemap.xml

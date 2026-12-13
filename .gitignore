@@ -1,0 +1,17 @@
+# Private source files: never publish
+CV/
+My images/
+muse-data/
+gsc-data/
+kwp-data/
+
+# Secrets and local settings
+.env
+*.key
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
